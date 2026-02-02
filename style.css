@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f0f0;
+  perspective: 1000px; 
+}
+
+.card-container {
+  width: 300px;
+  height: 180px;
+}
+
+.credit-card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.card-container:hover .credit-card {
+  transform: rotateY(180deg);
+}
+
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  backface-visibility: hidden;
+  color: white;
+}
+
+.card-front {
+  background: linear-gradient(135deg, #1e5799, #2989d8);
+  padding: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.chip {
+  width: 40px;
+  height: 30px;
+  background: gold;
+  border-radius: 5px;
+}
+
+.card-number {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-holder span,
+.card-expiry span {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+}
+
+.card-holder p,
+.card-expiry p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.card-back {
+  background: linear-gradient(135deg, #1e5799, #2989d8); ;
+  transform: rotateY(180deg);
+  padding: 20px;
+}
+
+.magnetic-strip {
+  height: 40px;
+  background: black;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+.cvv-section {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+  align-items: center;
+}
+
+.cvv-section span {
+  margin-right: 10px;
+  font-size: 0.7rem;
+}
+
+.cvv-box {
+  background: white;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.signature {
+  margin-top: 10px;
+  font-size: 0.6rem;
+  border-top: 1px solid white;
+  padding-top: 5px;
+}
+
+.card-logo-back {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: white;
+}
